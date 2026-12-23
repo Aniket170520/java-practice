@@ -31,11 +31,6 @@ public class Employee {
         private String city;
 
         //Step 4: Create methods inside the Builder class
-        public Builder salary(double salary) {
-            this.salary = salary;
-            return this;
-        }
-
         public Builder id(int id) {
             this.id = id;
             return this;
@@ -51,6 +46,11 @@ public class Employee {
             return this;
         }
 
+        public Builder salary(double salary) {
+            this.salary = salary;
+            return this;
+        }
+
         public Builder city(String city) {
             this.city = city;
             return this;
@@ -62,12 +62,12 @@ public class Employee {
         }
     }
 
-    public String getName() {
-        return name;
-    }
-
     public int getId() {
         return id;
+    }
+
+    public String getName() {
+        return name;
     }
 
     public String getDepartment() {
@@ -84,7 +84,7 @@ public class Employee {
 
     @Override
     public String toString() {
-        return "BuilderPattern{" +
+        return "Employee{" +
                 "id=" + id +
                 ", name='" + name + '\'' +
                 ", department='" + department + '\'' +

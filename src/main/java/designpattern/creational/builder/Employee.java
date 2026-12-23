@@ -92,4 +92,14 @@ public class Employee {
                 ", city='" + city + '\'' +
                 '}';
     }
+
+//    Employee employee = Employee.builder()
+//            .id(1)
+//            .name("aniket")
+//            .city("xyz")
+//            .department("IT")
+//            .salary(10000)
+//            .build();
+//
+//        System.out.println(employee);
 }

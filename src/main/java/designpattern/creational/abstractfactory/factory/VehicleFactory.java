@@ -6,4 +6,8 @@ import designpattern.creational.abstractfactory.Car;
 public interface VehicleFactory {
     Car createCar();
     Bike createBike();
+
+//    VehicleFactory vehicleFactory = new PetrolFactory();
+//    Bike bike = vehicleFactory.createBike();
+//        bike.ride();
 }

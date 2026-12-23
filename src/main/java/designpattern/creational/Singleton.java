@@ -39,4 +39,7 @@ public class Singleton implements Serializable, Cloneable{
     protected Object clone() throws CloneNotSupportedException {//prevents cloning of object
         throw new CloneNotSupportedException();
     }
+
+//    Singleton singleton = Singleton.getInstance();
+//        singleton.printInput("xyz");
 }

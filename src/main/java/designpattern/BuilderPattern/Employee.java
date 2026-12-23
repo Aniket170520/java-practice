@@ -1,7 +1,7 @@
-package designpattern;
+package designpattern.BuilderPattern;
 
 //Step 1: Create the main class with private final fields
-public class BuilderPattern {
+public class Employee {
     private final int id;
     private final String name;
     private final String department;
@@ -9,7 +9,7 @@ public class BuilderPattern {
     private final String city;
 
     //    Step 3: Create a private constructor in the main class
-    private BuilderPattern(Builder builder) {
+    private Employee(Builder builder) {
         this.id = builder.id;
         this.name = builder.name;
         this.department = builder.department;
@@ -57,8 +57,8 @@ public class BuilderPattern {
         }
 
         //Step 6 Create the build() method inside builder class
-        public BuilderPattern build() {
-            return new BuilderPattern(this);
+        public Employee build() {
+            return new Employee(this);
         }
     }
 

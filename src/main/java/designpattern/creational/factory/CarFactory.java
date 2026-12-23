@@ -1,4 +1,4 @@
-package designpattern.factorypattern;
+package designpattern.creational.factory;
 
 public class CarFactory {
     public static Car getCar(String carType){
@@ -6,7 +6,10 @@ public class CarFactory {
             case "suv" -> new SUV();
             case "sedan" -> new Sedan();
             case "ev" -> new EV();
-            default -> null;
+            case null, default -> throw new RuntimeException("Type not supported");
         };
     }
+
+//    Car car = CarFactory.getCar("EV");
+//    car.assemble();
 }

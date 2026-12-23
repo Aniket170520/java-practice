@@ -1,4 +1,4 @@
-package designpattern.factorypattern;
+package designpattern.creational.factory;
 
 public class Sedan implements Car{
     @Override

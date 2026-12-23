@@ -1,4 +1,4 @@
-package designpattern;
+package designpattern.creational;
 
 public class Prototype implements Cloneable {//creates new objects by cloning existing once
     private String name;

@@ -1,6 +1,6 @@
-package designpattern.abstractfactorypattern.factory.petrol;
+package designpattern.creational.abstractfactory.factory.petrol;
 
-import designpattern.abstractfactorypattern.Car;
+import designpattern.creational.abstractfactory.Car;
 
 public class PetrolCar implements Car {
     @Override

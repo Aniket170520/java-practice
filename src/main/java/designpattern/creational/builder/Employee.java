@@ -1,4 +1,4 @@
-package designpattern.builderpattern;
+package designpattern.creational.builder;
 
 //Step 1: Create the main class with private final fields
 public class Employee {

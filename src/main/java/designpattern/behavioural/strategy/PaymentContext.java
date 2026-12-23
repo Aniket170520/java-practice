@@ -1,4 +1,4 @@
-package designpattern.strategy;
+package designpattern.behavioural.strategy;
 
 public class PaymentContext {
     private PaymentStrategy paymentStrategy;

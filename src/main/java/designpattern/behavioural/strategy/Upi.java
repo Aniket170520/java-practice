@@ -1,4 +1,4 @@
-package designpattern.strategy;
+package designpattern.behavioural.strategy;
 
 public class Upi implements PaymentStrategy{
     @Override

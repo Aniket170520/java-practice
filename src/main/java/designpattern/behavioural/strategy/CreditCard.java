@@ -1,4 +1,4 @@
-package designpattern.strategy;
+package designpattern.behavioural.strategy;
 
 public class CreditCard implements PaymentStrategy{
     @Override

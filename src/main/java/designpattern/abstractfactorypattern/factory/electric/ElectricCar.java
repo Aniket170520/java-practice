@@ -1,6 +1,6 @@
-package designpattern.abstractFactoryPattern.factory.electric;
+package designpattern.abstractfactorypattern.factory.electric;
 
-import designpattern.abstractFactoryPattern.Car;
+import designpattern.abstractfactorypattern.Car;
 
 public class ElectricCar implements Car {
     @Override

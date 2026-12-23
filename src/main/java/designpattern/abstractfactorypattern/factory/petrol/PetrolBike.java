@@ -1,6 +1,6 @@
-package designpattern.abstractFactoryPattern.factory.petrol;
+package designpattern.abstractfactorypattern.factory.petrol;
 
-import designpattern.abstractFactoryPattern.Bike;
+import designpattern.abstractfactorypattern.Bike;
 
 public class PetrolBike implements Bike {
     @Override
